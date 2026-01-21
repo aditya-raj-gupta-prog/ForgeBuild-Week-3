@@ -1,0 +1,39 @@
+[00:00:01.837] Server  LOG     ✓ Ready in 1311ms
+[00:00:08.245] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:26.416] Browser LOG     Attempting to connect...
+[00:00:26.416] Browser LOG     Connected: 0x843361fe7f17cde69cdda58a7174fa328475823c
+[00:00:28.129] Browser ERROR   Error fetching balance: {"code":"BAD_DATA","info":{"method":"s_addressToAmountDeposited","signature":"s_addressToAmountDeposited(address)"},"shortMessage":"could not decode result data","value":"0x"}
+[00:00:55.215] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:57.011] Browser LOG     Attempting to connect...
+[00:00:57.011] Browser LOG     Connected: 0x843361fe7f17cde69cdda58a7174fa328475823c
+[00:00:57.615] Browser ERROR   Error fetching balance: {"code":"BAD_DATA","info":{"method":"s_addressToAmountDeposited","signature":"s_addressToAmountDeposited(address)"},"shortMessage":"could not decode result data","value":"0x"}
+[00:08:16.791] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:18.377] Browser LOG     Attempting to connect...
+[00:08:18.377] Browser LOG     Connected: 0x843361fe7f17cde69cdda58a7174fa328475823c
+[00:08:18.377] Browser LOG     THE REAL ADDRESS IS: 0x71c4f942F9fF61B406d993a6e006d94d6e06C94E
+[00:08:19.630] Browser ERROR   Error fetching balance: {"code":"BAD_DATA","info":{"method":"s_addressToAmountDeposited","signature":"s_addressToAmountDeposited(address)"},"shortMessage":"could not decode result data","value":"0x"}
+[00:08:29.005] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:30.747] Browser LOG     Attempting to connect...
+[00:08:30.748] Browser LOG     Connected: 0x843361fe7f17cde69cdda58a7174fa328475823c
+[00:08:30.748] Browser LOG     THE REAL ADDRESS IS: 0x71c4f942F9fF61B406d993a6e006d94d6e06C94E
+[00:08:30.748] Browser ERROR   Error fetching balance: {"code":"BAD_DATA","info":{"method":"s_addressToAmountDeposited","signature":"s_addressToAmountDeposited(address)"},"shortMessage":"could not decode result data","value":"0x"}
+[00:10:44.779] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:48.756] Browser LOG     Attempting to connect...
+[00:10:48.756] Browser LOG     Connected: 0x843361fe7f17cde69cdda58a7174fa328475823c
+[00:10:48.756] Browser LOG     THE REAL ADDRESS IS: 0x71c4f942F9fF61B406d993a6e006d94d6e06C94E
+[00:10:50.166] Browser ERROR   Error fetching balance: {"code":"BAD_DATA","info":{"method":"s_addressToAmountDeposited","signature":"s_addressToAmountDeposited(address)"},"shortMessage":"could not decode result data","value":"0x"}
+[00:14:04.512] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:06.076] Browser LOG     Attempting to connect...
+[00:14:06.451] Browser LOG     Connected: 0x843361fe7f17cde69cdda58a7174fa328475823c
+[00:14:06.451] Browser LOG     THE REAL ADDRESS IS: 0x71c4f942F9fF61B406d993a6e006d94d6e06C94E
+[00:14:06.837] Browser ERROR   Error fetching balance: {"code":"BAD_DATA","info":{"method":"s_addressToAmountDeposited","signature":"s_addressToAmountDeposited(address)"},"shortMessage":"could not decode result data","value":"0x"}
+[00:14:19.808] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:22.553] Browser LOG     Attempting to connect...
+[00:14:22.553] Browser LOG     Connected: 0x843361fe7f17cde69cdda58a7174fa328475823c
+[00:14:22.553] Browser LOG     THE REAL ADDRESS IS: 0x71c4f942F9fF61B406d993a6e006d94d6e06C94E
+[00:14:23.329] Browser ERROR   Error fetching balance: {"code":"BAD_DATA","info":{"method":"s_addressToAmountDeposited","signature":"s_addressToAmountDeposited(address)"},"shortMessage":"could not decode result data","value":"0x"}
+[00:14:44.045] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:45.370] Browser LOG     Attempting to connect...
+[00:14:48.606] Browser LOG     Connected: 0x843361fe7f17cde69cdda58a7174fa328475823c
+[00:14:48.606] Browser LOG     THE REAL ADDRESS IS: 0x71c4f942F9fF61B406d993a6e006d94d6e06C94E
+[00:15:29.019] Browser LOG     THE REAL ADDRESS IS: 0x71c4f942F9fF61B406d993a6e006d94d6e06C94E
